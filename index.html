@@ -1,0 +1,959 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Urvishkumar Badreshiya: how I turn first-time guests into regulars, with audit results and four cases, for the Restaurant Manager role at Rosa's Thai, Dubai.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23D50032'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='900' font-size='26' text-anchor='middle' fill='%23FFF5F0'%3EUB%3C/text%3E%3C/svg%3E">
+<title>Regulars · Urvishkumar Badreshiya</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..800;1,9..144,500..800&family=Figtree:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a neighbourhood canteen drawn at dusk, then a guest's seven steps from first visit to regular on a maroon band, an audit console, four illustrated cases, and red bands for habits and the close. Off-white ground, chilli red, lantern pink. Single committed light look. */
+:root{
+  --red:#D50032; --red-deep:#A3002A; --red-dark:#B1002A; --maroon:#3B0C18; --maroon-2:#4D1322; --maroon-3:#62192C;
+  --pink:#F2BED8; --pink-soft:#F8DCE9; --blush:#FCEDF3;
+  --cream:#FAF3ED; --paper:#FFFBF8; --ink:#2B1018; --muted:#6E5960; --line:rgba(43,16,24,.12);
+  --glow:#FFE2C4; --flame:#F28A2E; --leaf:#5E7D4E;
+  --on-dark:#FFF5F0; --muted-on-dark:#E7B9C9; --body-on-dark:#F6DCE4;
+  --f-display:"Fraunces",Georgia,"Times New Roman",serif;
+  --f-body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"DM Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --ease-out:cubic-bezier(.22,1,.36,1);
+  --radius:20px;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font-family:var(--f-body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:40;background:var(--paper)}
+a{color:inherit}
+h1,h2,h3{font-family:var(--f-display);font-weight:700;line-height:1.12;text-wrap:balance;margin:0;letter-spacing:-.01em}
+p{margin:0}
+svg{display:block}
+.wrap{max-width:1160px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.eyebrow{font-family:var(--f-mono);font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--red-deep)}
+.on-dark{background:var(--maroon);color:var(--on-dark)}
+.on-red{background:var(--red);color:var(--on-dark)}
+.on-dark .eyebrow{color:var(--pink)}
+.on-red .eyebrow{color:var(--on-dark)}
+.section{padding-block:clamp(72px,9vw,120px)}
+.section-head{display:grid;gap:14px;max-width:760px;margin-bottom:48px}
+.section-head h2{font-size:clamp(2rem,3.8vw,2.9rem)}
+.section-head p{color:var(--muted);max-width:62ch}
+.on-dark .section-head p{color:var(--muted-on-dark)}
+.on-red .section-head p{color:var(--on-dark)}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px;border-radius:6px}
+.on-red :focus-visible{outline-color:var(--on-dark)}
+.note{font-family:var(--f-mono);font-size:.7rem;color:var(--muted);letter-spacing:.04em}
+.on-dark .note{color:var(--muted-on-dark)}
+
+/* header */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:rgba(255,251,248,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--f-display);font-size:1.12rem;font-weight:700;white-space:nowrap}
+.mono-badge{width:30px;height:30px;border-radius:50%;background:var(--red);color:var(--on-dark);display:grid;place-items:center;font-family:var(--f-mono);font-size:.7rem;font-weight:500}
+.links{display:flex;gap:20px;flex-wrap:wrap;font-size:.9rem}
+.links a{text-decoration:none;color:var(--muted);transition:color .2s var(--ease-out)}
+.links a:hover{color:var(--ink)}
+@media (max-width:820px){.links{display:none}}
+
+/* hero */
+.hero{padding-block:clamp(40px,6vw,80px) clamp(56px,7vw,96px)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,5vw,64px);align-items:center}
+.hero-copy{display:grid;gap:22px;min-width:0}
+.hero h1{font-size:clamp(2.4rem,5vw,3.8rem)}
+.hero h1 em{font-style:italic;color:var(--red)}
+.lede{font-size:1.14rem;color:var(--muted);max-width:54ch}
+.status{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-family:var(--f-mono);font-size:.74rem;letter-spacing:.05em;padding:6px 11px;border:1px solid var(--line);border-radius:999px;background:var(--paper)}
+.cta{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;font-size:.95rem;padding:11px 18px;border-radius:999px;transition:transform .2s var(--ease-out),background .2s var(--ease-out)}
+.btn-red{background:var(--red);color:var(--on-dark)}
+.btn-red:hover{transform:translateY(-2px);background:var(--red-deep)}
+.btn-line{border:1px solid var(--line);background:var(--paper)}
+.btn-line:hover{transform:translateY(-2px)}
+.contact{font-size:.9rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 18px}
+.contact span{user-select:all}
+
+.scene-wrap{position:relative;min-width:0}
+.scene{width:100%;height:auto;border-radius:26px;box-shadow:0 40px 80px -40px rgba(59,12,24,.65)}
+.float{position:absolute;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:10px 14px;box-shadow:0 18px 40px -20px rgba(59,12,24,.5);display:grid;gap:2px}
+.float b{font-family:var(--f-display);font-size:1.25rem;font-weight:700;line-height:1.1}
+.float span{font-family:var(--f-mono);font-size:.68rem;color:var(--muted);letter-spacing:.04em}
+.float-a{left:-18px;top:22px}
+.float-b{right:-14px;top:40%}
+.float-a .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--red);margin-right:6px}
+@media (max-width:960px){.hero-grid{grid-template-columns:1fr}.float-a{left:10px}.float-b{right:auto;left:10px;top:auto;bottom:-18px}}
+
+/* ticker */
+.ticker{background:var(--red);color:var(--on-dark);overflow:hidden}
+.ticker-track{display:flex;gap:42px;white-space:nowrap;padding-block:16px;font-family:var(--f-mono);font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;will-change:transform}
+.ticker-track span{display:inline-flex;align-items:center;gap:42px}
+.ticker-track span::after{content:"";width:7px;height:9px;border-radius:50%;background:var(--pink)}
+
+/* story */
+.story-grid{display:grid;grid-template-columns:340px minmax(0,1fr);gap:clamp(28px,5vw,72px)}
+.route-card{position:sticky;top:calc(env(safe-area-inset-top,0px) + 88px);align-self:start;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:grid;gap:14px}
+.route-card h3{font-size:1.1rem}
+.route-svg{width:100%;height:auto}
+.route-svg .land{fill:var(--pink-soft)}
+.route-svg .path-bg{stroke:rgba(43,16,24,.18);stroke-width:1.6;fill:none;stroke-dasharray:3 5}
+.route-svg .path{stroke:var(--red);stroke-width:2.6;fill:none;stroke-linecap:round}
+.route-svg .stop{fill:var(--paper);stroke:var(--muted);stroke-width:2;transition:fill .35s var(--ease-out),stroke .35s var(--ease-out)}
+.route-svg .stop.on{fill:var(--red);stroke:var(--red-deep)}
+.route-svg text{font-family:var(--f-mono);font-size:10px;fill:var(--muted)}
+.route-list{list-style:none;margin:0;padding:0;display:grid;border-top:1px solid var(--line)}
+.route-list li{display:grid;grid-template-columns:52px 1fr;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:.86rem;color:var(--muted);transition:color .3s var(--ease-out)}
+.route-list li.on{color:var(--ink)}
+.route-list li.on .yr{color:var(--red)}
+.route-list .yr{font-family:var(--f-mono);font-size:.76rem}
+.chapters{display:grid;gap:44px;min-width:0}
+.chapter{display:grid;gap:10px;padding-left:22px;border-left:2px solid var(--line);transition:border-color .35s var(--ease-out)}
+.chapter.on{border-left-color:var(--red)}
+.chapter .eyebrow{color:var(--muted)}
+.chapter h3{font-size:1.5rem}
+.chapter p{max-width:62ch}
+@media (max-width:960px){.story-grid{grid-template-columns:1fr}.route-card{position:relative;top:0}}
+
+/* audit console */
+.console{display:grid;grid-template-columns:64px minmax(0,1fr);background:var(--paper);border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:0 40px 80px -50px rgba(59,12,24,.55)}
+.console-side{background:var(--maroon);display:grid;align-content:start;justify-items:center;gap:18px;padding:20px 0}
+.console-side i{width:30px;height:30px;border-radius:9px;background:var(--maroon-3);display:block}
+.console-side i:first-child{background:var(--red)}
+.console-main{padding:24px;display:grid;gap:22px;min-width:0}
+.console-head{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;align-items:baseline}
+.console-head h3{font-size:1.2rem}
+.pill{font-family:var(--f-mono);font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;background:#E5EFE3;color:#2F5D2A;padding:4px 10px;border-radius:999px}
+.quote{font-family:var(--f-display);font-style:italic;font-size:clamp(1.3rem,2.4vw,1.7rem);font-weight:600;color:var(--red-deep);display:grid;gap:6px;border-left:3px solid var(--pink);padding-left:16px}
+.quote span{font-family:var(--f-mono);font-style:normal;font-size:.7rem;font-weight:400;color:var(--muted);letter-spacing:.04em}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.tile{border:1px solid var(--line);border-radius:14px;padding:14px;display:grid;gap:4px;background:#fff;min-width:0;align-content:start}
+.tile b{font-family:var(--f-display);font-size:1.75rem;font-weight:700;line-height:1.1;font-variant-numeric:tabular-nums;color:var(--ink)}
+.tile span{font-size:.8rem;color:var(--muted);line-height:1.35}
+.charts{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:16px}
+.chart-card{border:1px solid var(--line);border-radius:14px;padding:16px;background:#fff;display:grid;gap:12px;min-width:0;align-content:start}
+.chart-card h4{margin:0;font-family:var(--f-mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:500}
+.bars{display:grid;gap:10px}
+.bar-row{display:grid;grid-template-columns:150px minmax(0,1fr) 58px;gap:10px;align-items:center;font-size:.85rem}
+.bar-track{height:12px;border-radius:999px;background:var(--pink-soft);overflow:hidden}
+.bar-fill{height:100%;background:var(--red);border-radius:999px;transform-origin:left}
+.bar-row .v{font-family:var(--f-mono);font-size:.78rem;text-align:right;font-variant-numeric:tabular-nums}
+.axis{display:grid;grid-template-columns:150px minmax(0,1fr) 58px;gap:10px;font-family:var(--f-mono);font-size:.66rem;color:var(--muted)}
+.axis div{display:flex;justify-content:space-between}
+.donut-wrap{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:center}
+.donut{width:120px;height:120px;min-width:0;max-width:120px}
+.donut-wrap>*{min-width:0}
+.donut .trk{stroke:var(--pink-soft);stroke-width:12;fill:none}
+.donut .fil{stroke:var(--red);stroke-width:12;fill:none;stroke-linecap:round}
+.donut text{font-family:var(--f-display);font-size:20px;font-weight:700;fill:var(--ink)}
+.legend{display:grid;gap:6px;font-size:.84rem;color:var(--muted)}
+.legend b{color:var(--ink);font-weight:600}
+@media (max-width:980px){.charts{grid-template-columns:1fr}}
+@media (max-width:620px){.console{grid-template-columns:1fr}.console-side{display:none}.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.bar-row,.axis{grid-template-columns:110px minmax(0,1fr) 52px}.console-main{padding:16px}}
+
+/* journey */
+.cd-top{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.cd-progress{display:flex;align-items:center;gap:14px;min-width:240px}
+.cd-progress .trk{flex:1;height:4px;background:rgba(255,245,240,.16);border-radius:999px;overflow:hidden}
+.cd-progress .fil{height:100%;background:var(--pink);transform-origin:left;transform:scaleX(1)}
+.cd-progress .count{font-family:var(--f-mono);font-size:.8rem;color:var(--pink);white-space:nowrap;font-variant-numeric:tabular-nums}
+.track{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.stage{background:var(--paper);color:var(--ink);border-radius:var(--radius);overflow:hidden;display:grid;grid-template-rows:auto 1fr;min-width:0}
+.stage .art{background:var(--pink-soft);aspect-ratio:16/9;display:grid;place-items:center;position:relative;max-width:100%}
+.stage .art svg{width:82%;height:auto;max-height:88%}
+.stage .art .num{position:absolute;top:12px;left:14px;font-family:var(--f-mono);font-size:.74rem;color:var(--red-deep)}
+.stage .art .site{position:absolute;top:10px;right:12px;font-family:var(--f-mono);font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;background:var(--maroon);color:var(--pink);padding:4px 9px;border-radius:999px}
+.stage .txt{padding:20px 22px 24px;display:grid;gap:8px;align-content:start}
+.stage h3{font-size:1.28rem}
+.stage p{color:var(--muted);font-size:.96rem}
+.regular-card{background:var(--red);color:var(--on-dark);border-radius:var(--radius);display:grid;place-content:center;justify-items:start;gap:10px;padding:32px;min-width:0}
+.regular-card .eyebrow{color:var(--on-dark)}
+.regular-card strong{font-family:var(--f-display);font-size:2rem;line-height:1.1}
+.track.h{display:flex;width:max-content;gap:22px}
+.track.h .stage,.track.h .regular-card{width:min(420px,78vw);flex:0 0 auto}
+.pin-wrap{overflow:hidden}
+#journey.pinned{padding-block:44px 40px}
+#journey.pinned .section-head h2{font-size:clamp(1.8rem,3vw,2.4rem)}
+@media (max-width:680px){.track{grid-template-columns:1fr}}
+
+/* brief */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--paper)}
+table{border-collapse:collapse;width:100%;min-width:600px;font-size:.95rem}
+th,td{text-align:left;padding:16px 20px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:500;background:var(--blush)}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:600;width:34%}
+td:last-child{width:96px}
+td a{color:var(--red-deep);text-underline-offset:3px}
+.strong{display:inline-flex;align-items:center;gap:6px;font-family:var(--f-mono);font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--red-deep);white-space:nowrap}
+.strong::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--red)}
+
+/* cases */
+.cases{display:grid;gap:28px}
+.case{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);background:var(--paper);border:1px solid var(--line);border-radius:24px;overflow:hidden}
+.case:nth-child(even){grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)}
+.case:nth-child(even) .case-art{order:2}
+.case-art{background:var(--maroon);display:grid;place-items:center;padding:28px 28px 52px;position:relative;min-height:300px}
+.case-art svg{width:100%;height:auto;max-width:420px}
+.case-art .note{position:absolute;bottom:12px;left:16px;color:var(--muted-on-dark)}
+.case-body{padding:clamp(22px,3.4vw,40px);display:grid;gap:14px;align-content:start;min-width:0}
+.case-body .eyebrow{color:var(--muted)}
+.case-body h3{font-size:1.55rem}
+.case-body .lesson{border-top:1px solid var(--line);padding-top:12px;color:var(--muted);font-size:.95rem}
+.case-body .lesson b{color:var(--ink);font-weight:600}
+.tl{list-style:none;margin:0 0 0 6px;padding:0;border-left:2px solid var(--pink)}
+.tl li{display:grid;grid-template-columns:64px 1fr;gap:12px;padding:6px 0 6px 14px;font-size:.93rem;position:relative}
+.tl li::before{content:"";position:absolute;left:-6px;top:13px;width:10px;height:10px;border-radius:50%;background:var(--red)}
+.tl .t{font-family:var(--f-mono);font-size:.8rem;color:var(--red-deep);font-variant-numeric:tabular-nums}
+.ladder{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-family:var(--f-mono);font-size:.72rem}
+.ladder span{padding:5px 9px;border:1px solid var(--line);border-radius:999px;background:var(--cream)}
+.ladder span:last-child{background:var(--pink);border-color:transparent}
+.ladder em{font-style:normal;color:var(--muted)}
+@media (max-width:860px){.case,.case:nth-child(even){grid-template-columns:1fr}.case:nth-child(even) .case-art{order:0}.case-art{min-height:240px}}
+
+/* habits */
+.habits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.habit{position:relative;background:var(--red-dark);border:1px solid rgba(255,245,240,.16);border-radius:var(--radius);padding:24px;display:grid;gap:12px;align-content:start;transition:transform .35s var(--ease-out),border-color .35s var(--ease-out),background .35s var(--ease-out)}
+.habit .ic{width:44px;height:44px;border-radius:12px;background:var(--red-deep);display:grid;place-items:center;transition:background .35s var(--ease-out)}
+.habit .ic svg{width:24px;height:24px;stroke:var(--pink);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;transition:stroke .35s var(--ease-out),transform .35s var(--ease-out)}
+.habit .k{font-family:var(--f-mono);font-size:.7rem;color:var(--on-dark);letter-spacing:.06em}
+.habit h3{font-size:1.25rem}
+.habit p{color:var(--on-dark);font-size:.94rem}
+.habit .where{font-family:var(--f-mono);font-size:.68rem;color:var(--on-dark);border-top:1px solid rgba(255,245,240,.2);padding-top:10px}
+@media (hover:hover){
+  .habit:hover,.habit:focus-visible{transform:translateY(-4px);border-color:rgba(242,190,216,.7);background:var(--maroon)}
+  .habit:hover .ic,.habit:focus-visible .ic{background:var(--pink)}
+  .habit:hover .ic svg,.habit:focus-visible .ic svg{stroke:var(--maroon);transform:scale(1.08)}
+}
+@media (max-width:900px){.habits{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.habits{grid-template-columns:1fr}}
+
+/* plan */
+.plan{display:grid;grid-template-columns:15fr 15fr 30fr 30fr;gap:16px}
+.plan>div{display:grid;gap:8px;align-content:start;min-width:0}
+.seg{height:12px;border-radius:999px;background:var(--pink-soft);overflow:hidden;margin-bottom:6px}
+.seg i{display:block;height:100%;background:var(--red);transform-origin:left;transform:scaleX(1)}
+.plan .d{font-family:var(--f-mono);font-size:.74rem;color:var(--red-deep)}
+.plan h3{font-size:1.22rem}
+.plan p{font-size:.93rem;color:var(--muted)}
+@media (max-width:760px){.plan{grid-template-columns:1fr 1fr;row-gap:28px}}
+
+/* faq */
+.faq-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,64px);align-items:start}
+.faq{display:grid;gap:10px}
+details{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:4px 20px}
+summary{cursor:pointer;list-style:none;font-family:var(--f-display);font-size:1.15rem;font-weight:700;padding:16px 0;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--f-body);color:var(--red);font-weight:400}
+details[open] summary::after{content:"–"}
+details .ans{padding-bottom:18px;display:grid;gap:10px;max-width:68ch}
+details ul{margin:0;padding-left:18px;display:grid;gap:6px}
+details li b{font-weight:600}
+@media (max-width:900px){.faq-grid{grid-template-columns:1fr}}
+
+/* close */
+.close{padding-block:clamp(64px,9vw,104px)}
+.close-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:40px;align-items:center}
+.close h2{font-size:clamp(1.8rem,3.4vw,2.6rem)}
+.close p{color:var(--on-dark);margin-top:16px}
+.close svg{width:100%;height:auto;max-width:360px;justify-self:end}
+@media (max-width:860px){.close-grid{grid-template-columns:1fr}.close svg{justify-self:start;max-width:280px}}
+footer{background:var(--maroon);color:var(--muted-on-dark);font-size:.84rem;padding-block:22px calc(22px + env(safe-area-inset-bottom,0px))}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important;scroll-behavior:auto!important}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand"><span class="mono-badge" aria-hidden="true">UB</span>Urvishkumar Badreshiya</div>
+    <nav class="links" aria-label="Sections">
+      <a href="#story">Route</a><a href="#audits">Audits</a><a href="#journey">Regulars</a><a href="#brief">Brief</a><a href="#cases">Cases</a><a href="#plan">Plan</a><a href="#faq">FAQ</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow">Restaurant Manager · Dubai</span>
+      <h1>A first visit fills a table once. <em>Regulars</em> fill it every week.</h1>
+      <p class="lede">I have run busy premium casual and quick-service restaurants in the UK, from a brand's first store to a new Shake Shack. This page shows how I turn first-time guests into regulars, and how I keep the team and the standards steady while I do it.</p>
+      <div class="status" aria-label="Status">
+        <span class="chip">Indian national</span><span class="chip">Relocating to Dubai</span><span class="chip">Available immediately</span>
+      </div>
+      <div class="cta"><a class="btn btn-red" href="#journey">Follow a guest ↓</a><a class="btn btn-line" href="#cases">Read the cases</a></div>
+      <div class="contact"><span>urvish.mb@gmail.com</span><span>+91 99988 28555</span><span>linkedin.com/in/urvishkumar-badreshiya</span></div>
+    </div>
+
+    <div class="scene-wrap">
+      <svg class="scene" width="560" height="470" viewBox="0 0 560 470" role="img" aria-label="Illustration: a neighbourhood canteen at dusk, with lanterns, an open kitchen behind the window and a guest walking to the door">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B0C18"/><stop offset=".62" stop-color="#7A1631"/><stop offset="1" stop-color="#C8476A"/></linearGradient>
+          <radialGradient id="moon" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#F2BED8" stop-opacity=".6"/><stop offset="1" stop-color="#F2BED8" stop-opacity="0"/></radialGradient>
+          <linearGradient id="inside" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE9D2"/><stop offset="1" stop-color="#FFC9A0"/></linearGradient>
+          <linearGradient id="spill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE2C4" stop-opacity=".7"/><stop offset="1" stop-color="#FFE2C4" stop-opacity="0"/></linearGradient>
+          <clipPath id="sceneClip"><rect width="560" height="470" rx="26"/></clipPath>
+          <clipPath id="winClip"><rect x="92" y="226" width="214" height="152" rx="6"/></clipPath>
+        </defs>
+        <g clip-path="url(#sceneClip)">
+          <rect width="560" height="470" fill="url(#sky)"/>
+          <circle cx="458" cy="96" r="120" fill="url(#moon)"/>
+          <circle cx="458" cy="96" r="20" fill="#FCEDF3" opacity=".9"/>
+          <g fill="#FFF5F0" opacity=".55"><circle cx="60" cy="48" r="1.3"/><circle cx="160" cy="28" r="1"/><circle cx="250" cy="62" r="1.2"/><circle cx="360" cy="34" r="1"/><circle cx="34" cy="120" r="1"/><circle cx="530" cy="170" r="1.1"/></g>
+          <g fill="#4D1322"><rect x="0" y="200" width="56" height="210"/><rect x="496" y="188" width="64" height="222"/><rect x="510" y="150" width="22" height="40"/></g>
+          <!-- pavement -->
+          <rect x="0" y="394" width="560" height="76" fill="#4D1322"/>
+          <rect x="0" y="394" width="560" height="3" fill="#F2BED8" opacity=".35"/>
+          <path id="spillShape" d="M92 397 L306 397 L346 470 L52 470 Z" fill="url(#spill)" opacity=".7"/>
+          <!-- facade -->
+          <rect x="64" y="132" width="432" height="264" fill="#FAF3ED"/>
+          <rect x="64" y="132" width="432" height="16" fill="#D50032"/>
+          <!-- sign -->
+          <rect x="170" y="152" width="220" height="30" rx="15" fill="#3B0C18"/>
+          <text x="280" y="172" text-anchor="middle" font-family="DM Mono, monospace" font-size="11.5" letter-spacing="2.6" fill="#F2BED8">NEIGHBOURHOOD CANTEEN</text>
+          <!-- awning -->
+          <g>
+            <rect x="80" y="190" width="400" height="22" fill="#D50032"/>
+            <g fill="#FFF5F0"><rect x="100" y="190" width="20" height="22"/><rect x="140" y="190" width="20" height="22"/><rect x="180" y="190" width="20" height="22"/><rect x="220" y="190" width="20" height="22"/><rect x="260" y="190" width="20" height="22"/><rect x="300" y="190" width="20" height="22"/><rect x="340" y="190" width="20" height="22"/><rect x="380" y="190" width="20" height="22"/><rect x="420" y="190" width="20" height="22"/><rect x="460" y="190" width="20" height="22"/></g>
+            <path d="M80 212 q10 10 20 0 q10 10 20 0 q10 10 20 0 q10 10 20 0 q10 10 20 0 q10 10 20 0 q10 10 20 0 q10 10 20 0 q10 10 20 0 q10 10 20 0 q10 10 20 0 q10 10 20 0 q10 10 20 0 q10 10 20 0 q10 10 20 0 q10 10 20 0 q10 10 20 0 q10 10 20 0 q10 10 20 0 q10 10 20 0 Z" fill="#A3002A"/>
+          </g>
+          <!-- window with open kitchen -->
+          <rect x="86" y="220" width="226" height="164" rx="8" fill="#3B0C18"/>
+          <g clip-path="url(#winClip)">
+            <rect x="92" y="226" width="214" height="152" fill="url(#inside)"/>
+            <g stroke="#3B0C18" stroke-width="1.5"><line x1="140" y1="226" x2="140" y2="246"/><line x1="200" y1="226" x2="200" y2="246"/><line x1="260" y1="226" x2="260" y2="246"/></g>
+            <g fill="#D50032"><path d="M130 246 h20 l-4 10 h-12z"/><path d="M190 246 h20 l-4 10 h-12z"/><path d="M250 246 h20 l-4 10 h-12z"/></g>
+            <g fill="#FFE2C4" opacity=".9"><ellipse cx="140" cy="262" rx="18" ry="5"/><ellipse cx="200" cy="262" rx="18" ry="5"/><ellipse cx="260" cy="262" rx="18" ry="5"/></g>
+            <!-- chef at the wok -->
+            <g id="chef">
+              <circle cx="168" cy="292" r="11" fill="#7A1631"/>
+              <rect x="157" y="280" width="22" height="7" rx="3" fill="#FFF5F0"/>
+              <path d="M150 340 q0 -36 18 -36 q18 0 18 36z" fill="#FFF5F0"/>
+              <path d="M184 320 l26 -8" stroke="#3B0C18" stroke-width="4" stroke-linecap="round"/>
+            </g>
+            <g id="wok"><path d="M196 318 q22 16 44 0z" fill="#3B0C18"/></g>
+            <g id="flame" style="transform-origin:218px 318px"><path d="M204 318 q4 -14 10 -6 q2 -14 8 -4 q4 -10 8 2 q4 -6 6 8z" fill="#F28A2E"/><path d="M212 318 q4 -8 7 -2 q3 -8 6 0 q3 -4 4 2z" fill="#FFD27A"/></g>
+            <g id="steam" stroke="#FFF5F0" stroke-width="2" fill="none" stroke-linecap="round" opacity=".85"><path d="M214 296 q-5 -8 0 -16 q5 -8 0 -16"/><path d="M228 298 q-5 -8 0 -16 q5 -8 0 -16"/></g>
+            <!-- counter -->
+            <rect x="92" y="340" width="214" height="38" fill="#D50032"/>
+            <rect x="92" y="336" width="214" height="6" fill="#A3002A"/>
+            <g fill="#FFF5F0"><ellipse cx="262" cy="334" rx="14" ry="4"/><ellipse cx="288" cy="334" rx="10" ry="3"/></g>
+            <g fill="#F2BED8" opacity=".9"><circle cx="118" cy="358" r="5"/><circle cx="138" cy="358" r="5"/><circle cx="158" cy="358" r="5"/></g>
+          </g>
+          <rect x="86" y="220" width="226" height="164" rx="8" fill="none" stroke="#3B0C18" stroke-width="4"/>
+          <line x1="199" y1="224" x2="199" y2="380" stroke="#3B0C18" stroke-width="3" opacity=".4"/>
+          <!-- door -->
+          <rect x="334" y="232" width="74" height="162" rx="6" fill="#3B0C18"/>
+          <rect x="342" y="242" width="58" height="96" rx="4" fill="url(#inside)" opacity=".92"/>
+          <circle cx="398" cy="346" r="3" fill="#F2BED8"/>
+          <g id="openSign" style="transform-origin:371px 262px"><line x1="361" y1="250" x2="371" y2="262" stroke="#3B0C18" stroke-width="1.5"/><line x1="381" y1="250" x2="371" y2="262" stroke="#3B0C18" stroke-width="1.5"/><rect x="352" y="262" width="38" height="18" rx="4" fill="#F2BED8"/><text x="371" y="275" text-anchor="middle" font-family="DM Mono, monospace" font-size="9" letter-spacing="1.5" fill="#3B0C18">OPEN</text></g>
+          <!-- right window with diners -->
+          <rect x="424" y="232" width="58" height="104" rx="6" fill="#3B0C18"/>
+          <rect x="430" y="238" width="46" height="92" rx="4" fill="url(#inside)"/>
+          <g fill="#7A1631"><circle cx="443" cy="282" r="7"/><path d="M434 312 q0 -20 9 -20 q9 0 9 20z"/><circle cx="465" cy="284" r="7" fill="#A3002A"/><path d="M456 312 q0 -20 9 -20 q9 0 9 20z" fill="#A3002A"/></g>
+          <rect x="432" y="310" width="42" height="5" rx="2" fill="#3B0C18"/>
+          <!-- plants -->
+          <g><rect x="70" y="362" width="18" height="32" rx="3" fill="#D50032"/><g fill="#5E7D4E"><ellipse cx="74" cy="356" rx="8" ry="12" transform="rotate(-20 74 356)"/><ellipse cx="86" cy="354" rx="8" ry="12" transform="rotate(20 86 354)"/></g></g>
+          <g><rect x="414" y="362" width="18" height="32" rx="3" fill="#D50032"/><g fill="#5E7D4E"><ellipse cx="418" cy="356" rx="8" ry="12" transform="rotate(-20 418 356)"/><ellipse cx="430" cy="354" rx="8" ry="12" transform="rotate(20 430 354)"/></g></g>
+          <!-- lanterns -->
+          <g transform="translate(0 -26)"><path d="M56 104 Q280 150 504 104" stroke="#FFF5F0" stroke-opacity=".5" stroke-width="1.4" fill="none"/>
+          <g id="lanterns">
+            <g class="lt" style="transform-origin:96px 112px"><line x1="96" y1="112" x2="96" y2="118" stroke="#FFF5F0" stroke-opacity=".6"/><rect x="88" y="118" width="16" height="3" fill="#D50032"/><ellipse cx="96" cy="130" rx="10" ry="11" fill="#F2BED8"/><rect x="88" y="139" width="16" height="3" fill="#D50032"/></g>
+            <g class="lt" style="transform-origin:164px 124px"><line x1="164" y1="124" x2="164" y2="130" stroke="#FFF5F0" stroke-opacity=".6"/><rect x="156" y="130" width="16" height="3" fill="#D50032"/><ellipse cx="164" cy="142" rx="10" ry="11" fill="#FFE2C4"/><rect x="156" y="151" width="16" height="3" fill="#D50032"/></g>
+            <g class="lt" style="transform-origin:232px 130px"><line x1="232" y1="130" x2="232" y2="136" stroke="#FFF5F0" stroke-opacity=".6"/><rect x="224" y="136" width="16" height="3" fill="#D50032"/><ellipse cx="232" cy="148" rx="10" ry="11" fill="#F2BED8"/></g>
+            <g class="lt" style="transform-origin:328px 130px"><line x1="328" y1="130" x2="328" y2="136" stroke="#FFF5F0" stroke-opacity=".6"/><rect x="320" y="136" width="16" height="3" fill="#D50032"/><ellipse cx="328" cy="148" rx="10" ry="11" fill="#FFE2C4"/></g>
+            <g class="lt" style="transform-origin:396px 124px"><line x1="396" y1="124" x2="396" y2="130" stroke="#FFF5F0" stroke-opacity=".6"/><rect x="388" y="130" width="16" height="3" fill="#D50032"/><ellipse cx="396" cy="142" rx="10" ry="11" fill="#F2BED8"/><rect x="388" y="151" width="16" height="3" fill="#D50032"/></g>
+            <g class="lt" style="transform-origin:464px 112px"><line x1="464" y1="112" x2="464" y2="118" stroke="#FFF5F0" stroke-opacity=".6"/><rect x="456" y="118" width="16" height="3" fill="#D50032"/><ellipse cx="464" cy="130" rx="10" ry="11" fill="#FFE2C4"/><rect x="456" y="139" width="16" height="3" fill="#D50032"/></g>
+          </g></g>
+          <!-- the regular, walking in -->
+          <g id="guest">
+            <circle cx="452" cy="408" r="8" fill="#FFE2C4"/>
+            <rect x="443" y="417" width="18" height="34" rx="9" fill="#F2BED8"/>
+            <path d="M461 424 l10 -8" stroke="#F2BED8" stroke-width="5" stroke-linecap="round"/>
+          </g>
+          <g id="bubble"><rect x="470" y="384" width="62" height="22" rx="11" fill="#FFF5F0"/><path d="M478 404 l-6 8 12 -6z" fill="#FFF5F0"/><text x="501" y="399" text-anchor="middle" font-family="DM Mono, monospace" font-size="9" fill="#3B0C18">The usual?</text></g>
+          <g fill="#A3002A" opacity=".8"><g><circle cx="120" cy="412" r="7"/><rect x="112" y="420" width="16" height="30" rx="8"/></g><g><circle cx="146" cy="414" r="7" fill="#7A1631"/><rect x="138" y="422" width="16" height="28" rx="8" fill="#7A1631"/></g></g>
+        </g>
+      </svg>
+      <div class="float float-a"><span><i class="dot"></i>Every service</span><b>Table touches</b></div>
+      <div class="float float-b"><b>10+ nationalities</b><span>on my Birmingham team</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track" id="ticker">
+    <span>Greeted at the door</span><span>Table touches</span><span>Checked on the pass</span><span>Fixed on the spot</span><span>Remembered by name</span><span>Reviews answered</span><span>Delivery tracked weekly</span><span>Audit-ready every day</span><span>Greeted at the door</span><span>Table touches</span><span>Checked on the pass</span><span>Fixed on the spot</span><span>Remembered by name</span><span>Reviews answered</span><span>Delivery tracked weekly</span><span>Audit-ready every day</span>
+  </div>
+</div>
+
+<!-- STORY -->
+<section class="section" id="story">
+  <div class="wrap story-grid">
+    <aside class="route-card" aria-label="Route so far">
+      <h3>Route so far</h3>
+      <svg class="route-svg" width="300" height="200" viewBox="0 0 300 200" role="img" aria-label="Schematic route: Gujarat, Birmingham, Leicester, London, the Birmingham opening, then Dubai">
+        <path class="land" d="M120 20 C150 10 175 30 170 60 C168 90 150 110 130 104 C112 98 104 70 108 48 C110 34 112 24 120 20Z"/>
+        <path class="land" d="M30 120 C60 104 110 112 130 140 C150 170 110 196 70 192 C40 188 18 156 30 120Z"/>
+        <path class="path-bg" d="M62 166 C60 110 110 60 132 58 C150 56 150 76 156 80 C165 86 170 90 162 100 C150 112 130 92 132 70 C110 120 100 150 96 152"/>
+        <path class="path" id="routePath" d="M62 166 C60 110 110 60 132 58 C150 56 150 76 156 80 C165 86 170 90 162 100 C150 112 130 92 132 70 C110 120 100 150 96 152"/>
+        <circle class="stop" cx="62" cy="166" r="6"/><text x="22" y="186">Gujarat</text>
+        <circle class="stop" cx="132" cy="58" r="6"/><text x="82" y="48">Birmingham</text>
+        <circle class="stop" cx="156" cy="80" r="6"/><text x="176" y="76">Leicester</text>
+        <circle class="stop" cx="162" cy="100" r="6"/><text x="176" y="112">London</text>
+        <circle class="stop" cx="132" cy="70" r="4.5"/><text x="176" y="40">Birmingham opening</text>
+        <circle class="stop" cx="96" cy="152" r="6"/><text x="108" y="168">Dubai</text>
+        <line x1="138" y1="64" x2="174" y2="42" stroke="rgba(43,16,24,.25)" stroke-width="1"/>
+      </svg>
+      <span class="note">Schematic, not to scale.</span>
+      <ul class="route-list">
+        <li><span class="yr">2018</span><span>Vikram Engineering Works, Gujarat</span></li>
+        <li><span class="yr">2022</span><span>Aston MBA · Greggs, Birmingham</span></li>
+        <li><span class="yr">2024</span><span>Fresh Bake launch, Leicester</span></li>
+        <li><span class="yr">2024</span><span>Shake Shack Canary Wharf, London</span></li>
+        <li><span class="yr">2024</span><span>Shake Shack Birmingham opening</span></li>
+        <li><span class="yr">Next</span><span>Dubai</span></li>
+      </ul>
+    </aside>
+
+    <div class="chapters">
+      <div class="section-head" style="margin-bottom:0">
+        <span class="eyebrow">The route so far</span>
+        <h2>From a spinning-ring factory to a 120-seat dining room</h2>
+      </div>
+      <article class="chapter" data-stop="0">
+        <span class="eyebrow">Gujarat · 2018 to 2021</span>
+        <h3>A factory floor first</h3>
+        <p>My first operations job was at Vikram Engineering Works, a factory making spinning rings for the textile industry. Kaizen events, weekly 5S audits and fishbone sessions taught me to treat every delay as a process to fix.</p>
+      </article>
+      <article class="chapter" data-stop="1">
+        <span class="eyebrow">Birmingham · 2022 to 2024</span>
+        <h3>A shop to run, with nobody above me</h3>
+        <p>An MBA in Operations Management at Aston brought me to Birmingham, and Greggs gave me a shop. With no store manager in post, I ran one site and covered two more each week, baking 500 to 1,000 items a day to the sales pattern.</p>
+      </article>
+      <article class="chapter" data-stop="2">
+        <span class="eyebrow">Leicester · 2024</span>
+        <h3>A new brand, a first shop</h3>
+        <p>Fresh Bake hired me to help launch its first shop. Suppliers, opening orders, the till, training days and a soft launch all came before the first sale. From June 2024 I ran the store on my own.</p>
+      </article>
+      <article class="chapter" data-stop="3">
+        <span class="eyebrow">London · 2024</span>
+        <h3>Trained at the busiest site</h3>
+        <p>Shake Shack trained me at Canary Wharf, where I worked as Manager on Duty, leading the restaurant for whole shifts, and passed my own sign-off by running a full shift alone.</p>
+      </article>
+      <article class="chapter" data-stop="4">
+        <span class="eyebrow">Birmingham · December 2024</span>
+        <h3>A dining room of 120 to 150 seats</h3>
+        <p>Birmingham opened in December 2024 and the queues lasted fifteen days. After that, the work was keeping a big dining room full on ordinary days, with a team from more than ten nationalities.</p>
+      </article>
+      <article class="chapter" data-stop="5">
+        <span class="eyebrow">Dubai · next</span>
+        <h3>The next dining room</h3>
+        <p>Rosa's Thai in Dubai has grown from JBR to Dubai Hills and the Dubai Mall. Running one of those dining rooms, and filling it with regulars, is the step I want next.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- AUDITS -->
+<section class="section" id="audits" style="background:var(--paper);border-block:1px solid var(--line)">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">From the floor</span>
+      <h2>Standards a guest never has to think about</h2>
+      <p>Each figure comes from an audit report or a site record.</p>
+    </div>
+    <div class="console">
+      <div class="console-side" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <div class="console-main">
+        <div class="console-head"><h3>Shake Shack · Birmingham and Canary Wharf</h3><span class="pill">Pass</span></div>
+        <p class="quote">“A near perfectly managed Shack!”<span>Audit Point auditor's note, my last week at Birmingham, September 2025</span></p>
+        <div class="tiles">
+          <div class="tile"><b>99.9%</b><span>Audit Point independent brand-standards audit, Birmingham, September 2025</span></div>
+          <div class="tile"><b>98.71%</b><span>NSF food safety audit, March 2025, zero critical findings</span></div>
+          <div class="tile"><b>91%</b><span>Brand audit at Canary Wharf, with me as Manager on Duty</span></div>
+          <div class="tile"><b>96%</b><span>Margin audit at Canary Wharf, with me as Manager on Duty</span></div>
+          <div class="tile"><b>4.5+</b><span>Typical delivery-platform rating, tracked every week</span></div>
+          <div class="tile"><b>10+</b><span>Nationalities on the Birmingham team</span></div>
+        </div>
+        <div class="charts">
+          <div class="chart-card">
+            <h4>Section scores, from the two audit reports</h4>
+            <div class="bars">
+              <div class="bar-row"><span>Documentation</span><div class="bar-track"><div class="bar-fill" data-v="100"></div></div><span class="v">100%</span></div>
+              <div class="bar-row"><span>Front of house</span><div class="bar-track"><div class="bar-fill" data-v="100"></div></div><span class="v">100%</span></div>
+              <div class="bar-row"><span>Kitchen</span><div class="bar-track"><div class="bar-fill" data-v="99.8"></div></div><span class="v">99.8%</span></div>
+              <div class="bar-row"><span>Time and temperature</span><div class="bar-track"><div class="bar-fill" data-v="95.37"></div></div><span class="v">95.37%</span></div>
+            </div>
+            <div class="axis"><span></span><div><span>90%</span><span>95%</span><span>100%</span></div><span></span></div>
+            <span class="note">Bars start at 90%. First three: Audit Point, September 2025. Last: NSF, March 2025.</span>
+          </div>
+          <div class="chart-card">
+            <h4>NSF audit, March 2025</h4>
+            <div class="donut-wrap">
+              <svg class="donut" width="120" height="120" viewBox="0 0 120 120" aria-label="10 of 11 sections at 100 per cent"><circle class="trk" cx="60" cy="60" r="46"/><circle class="fil" id="donutFill" cx="60" cy="60" r="46" transform="rotate(-90 60 60)"/><text x="60" y="67" text-anchor="middle">10/11</text></svg>
+              <div class="legend"><span><b>10 of 11 sections</b> at 100%</span><span><b>0</b> critical findings</span><span>Auditor's best practices: hand-washing, cross-contamination and temperature controls</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- JOURNEY -->
+<section class="section on-dark" id="journey">
+  <div class="wrap">
+    <div class="cd-top">
+      <div class="section-head" style="margin-bottom:0">
+        <span class="eyebrow">From first visit to regular</span>
+        <h2>Seven moments that bring a guest back</h2>
+        <p>A guest decides to return because of small things done every time. Each step below is something I ran on the floor at Shake Shack, and most of it at every site.</p>
+      </div>
+      <div class="cd-progress" aria-hidden="true"><div class="trk"><div class="fil" id="cdFill"></div></div><span class="count" id="cdCount">7 / 7</span></div>
+    </div>
+  </div>
+  <div class="pin-wrap">
+    <div class="wrap">
+      <div class="track" id="track">
+        <article class="stage">
+          <div class="art"><span class="num">01</span><span class="site">Every site</span>
+            <svg width="200" height="120" viewBox="0 0 200 120" aria-hidden="true"><path d="M34 112 V40 a28 28 0 0 1 56 0 V112Z" fill="#FFE2C4" stroke="#3B0C18" stroke-width="2"/><path d="M34 112 V40 a28 28 0 0 1 28 -28 V112Z" fill="#D50032" transform="translate(-14 0) skewY(-6)"/><g fill="#3B0C18"><circle cx="122" cy="56" r="10"/><path d="M106 112 q0 -42 16 -42 q16 0 16 42z"/></g><path d="M136 80 l16 -14" stroke="#3B0C18" stroke-width="6" stroke-linecap="round"/><rect x="140" y="20" width="52" height="24" rx="12" fill="#FFFBF8" stroke="#3B0C18" stroke-width="1.6"/><text x="166" y="36" text-anchor="middle" font-family="DM Mono, monospace" font-size="10" fill="#3B0C18">Hello!</text><line x1="2" y1="112" x2="198" y2="112" stroke="#3B0C18" stroke-width="2"/></svg>
+          </div>
+          <div class="txt"><h3>Greeted at the door</h3><p>A host at the door greets every guest and thanks them on the way out. Orders are read back at the till, and guests are called by name when their food is ready.</p></div>
+        </article>
+        <article class="stage">
+          <div class="art"><span class="num">02</span><span class="site">Shake Shack</span>
+            <svg width="200" height="120" viewBox="0 0 200 120" aria-hidden="true"><circle cx="90" cy="64" r="44" fill="#FFFBF8" stroke="#3B0C18" stroke-width="2"/><g><circle cx="72" cy="50" r="12" fill="#FFE2C4" stroke="#3B0C18" stroke-width="1.5"/><circle cx="108" cy="50" r="12" fill="#FFE2C4" stroke="#3B0C18" stroke-width="1.5"/><circle cx="90" cy="84" r="12" fill="#FFE2C4" stroke="#3B0C18" stroke-width="1.5"/><circle cx="72" cy="50" r="5" fill="#D50032"/><circle cx="108" cy="50" r="5" fill="#5E7D4E"/><circle cx="90" cy="84" r="5" fill="#F28A2E"/></g><g transform="translate(140 22)"><path d="M6 0 h22 l-2 10 q10 4 10 16 v36 a6 6 0 0 1 -6 6 h-26 a6 6 0 0 1 -6 -6 v-36 q0 -12 10 -16z" fill="#F2BED8" stroke="#3B0C18" stroke-width="2"/><path d="M28 18 q14 0 14 14 q0 12 -12 14" fill="none" stroke="#3B0C18" stroke-width="2"/></g></svg>
+          </div>
+          <div class="txt"><h3>Table touches</h3><p>Managers and the team visit tables, run food and offer refills. At Shake Shack Birmingham the hospitality team ran most food to the tables and kept the dining room reset through service.</p></div>
+        </article>
+        <article class="stage">
+          <div class="art"><span class="num">03</span><span class="site">Shake Shack</span>
+            <svg width="200" height="120" viewBox="0 0 200 120" aria-hidden="true"><rect x="10" y="78" width="180" height="10" rx="3" fill="#3B0C18"/><ellipse cx="80" cy="72" rx="46" ry="10" fill="#FFFBF8" stroke="#3B0C18" stroke-width="2"/><path d="M52 70 q28 -26 56 0z" fill="#F28A2E"/><g fill="#5E7D4E"><circle cx="66" cy="62" r="4"/><circle cx="92" cy="58" r="4"/></g><g transform="translate(142 14)"><rect x="6" y="0" width="12" height="44" rx="6" fill="#FFFBF8" stroke="#3B0C18" stroke-width="2"/><circle cx="12" cy="52" r="10" fill="#D50032" stroke="#3B0C18" stroke-width="2"/><rect x="10" y="14" width="4" height="34" fill="#D50032"/></g><circle cx="120" cy="30" r="13" fill="#5E7D4E"/><path d="M114 30 l4 4 8 -8" stroke="#FFFBF8" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="txt"><h3>Checked on the pass</h3><p>Temperature and presentation are checked on the pass before any plate leaves the kitchen, so the dish a regular loved tastes the same next time.</p></div>
+        </article>
+        <article class="stage">
+          <div class="art"><span class="num">04</span><span class="site">Every site</span>
+            <svg width="200" height="120" viewBox="0 0 200 120" aria-hidden="true"><rect x="14" y="20" width="70" height="44" rx="14" fill="#FFFBF8" stroke="#3B0C18" stroke-width="2"/><path d="M30 62 l-6 16 18 -14" fill="#FFFBF8" stroke="#3B0C18" stroke-width="2" stroke-linejoin="round"/><text x="49" y="50" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-size="26" font-weight="700" fill="#D50032">!</text><path d="M92 46 h22" stroke="#3B0C18" stroke-width="2" stroke-dasharray="4 4"/><path d="M110 40 l8 6 -8 6" fill="none" stroke="#3B0C18" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="124" y="20" width="70" height="44" rx="14" fill="#5E7D4E"/><path d="M178 62 l6 16 -18 -14" fill="#5E7D4E"/><path d="M146 42 l7 7 14 -14" stroke="#FFFBF8" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><g fill="#3B0C18"><circle cx="100" cy="94" r="8"/><path d="M88 118 q0 -16 12 -16 q12 0 12 16z"/></g></svg>
+          </div>
+          <div class="txt"><h3>Fixed on the spot</h3><p>A complaint is handled in person while the guest is still there. Then the cause gets fixed, so the next guest never meets it.</p></div>
+        </article>
+        <article class="stage">
+          <div class="art"><span class="num">05</span><span class="site">Shake Shack</span>
+            <svg width="200" height="120" viewBox="0 0 200 120" aria-hidden="true"><g fill="#3B0C18"><circle cx="58" cy="44" r="12"/><path d="M38 112 q0 -50 20 -50 q20 0 20 50z"/></g><rect x="48" y="78" width="20" height="10" rx="2" fill="#F2BED8"/><g fill="#D50032"><circle cx="138" cy="44" r="12"/><path d="M118 112 q0 -50 20 -50 q20 0 20 50z"/></g><path d="M76 82 l18 -10" stroke="#3B0C18" stroke-width="6" stroke-linecap="round"/><path d="M120 82 l-18 -10" stroke="#D50032" stroke-width="6" stroke-linecap="round"/><path d="M98 26 c-6 -10 -20 -4 -14 6 l14 12 14 -12 c6 -10 -8 -16 -14 -6z" fill="#F2BED8" stroke="#3B0C18" stroke-width="1.5"/><line x1="2" y1="112" x2="198" y2="112" stroke="#3B0C18" stroke-width="2"/></svg>
+          </div>
+          <div class="txt"><h3>Remembered by name</h3><p>Regulars' names and usual orders are remembered. Team members who win a guest over are named in the pre-meal briefing, so everyone learns what good looks like.</p></div>
+        </article>
+        <article class="stage">
+          <div class="art"><span class="num">06</span><span class="site">Shake Shack</span>
+            <svg width="200" height="120" viewBox="0 0 200 120" aria-hidden="true"><rect x="62" y="6" width="76" height="110" rx="12" fill="#3B0C18"/><rect x="68" y="16" width="64" height="90" rx="6" fill="#FFFBF8"/><g fill="#D50032"><path d="M78 30 l2.4 5 5.4 .6 -4 3.6 1.2 5.4 -5 -2.8 -5 2.8 1.2 -5.4 -4 -3.6 5.4 -.6z" transform="translate(4 0)"/><path d="M78 30 l2.4 5 5.4 .6 -4 3.6 1.2 5.4 -5 -2.8 -5 2.8 1.2 -5.4 -4 -3.6 5.4 -.6z" transform="translate(18 0)"/><path d="M78 30 l2.4 5 5.4 .6 -4 3.6 1.2 5.4 -5 -2.8 -5 2.8 1.2 -5.4 -4 -3.6 5.4 -.6z" transform="translate(32 0)"/><path d="M78 30 l2.4 5 5.4 .6 -4 3.6 1.2 5.4 -5 -2.8 -5 2.8 1.2 -5.4 -4 -3.6 5.4 -.6z" transform="translate(46 0)"/></g><g stroke="#6E5960" stroke-width="2" stroke-linecap="round"><line x1="76" y1="56" x2="124" y2="56"/><line x1="76" y1="64" x2="114" y2="64"/></g><rect x="84" y="74" width="42" height="24" rx="8" fill="#F2BED8"/><g stroke="#3B0C18" stroke-width="2" stroke-linecap="round"><line x1="92" y1="83" x2="118" y2="83"/><line x1="92" y1="90" x2="110" y2="90"/></g></svg>
+          </div>
+          <div class="txt"><h3>Reviews answered</h3><p>I replied publicly to guest reviews, tracked scores and themes over time, and turned repeated complaints into fixes on the floor.</p></div>
+        </article>
+        <article class="stage">
+          <div class="art"><span class="num">07</span><span class="site">Shake Shack</span>
+            <svg width="200" height="120" viewBox="0 0 200 120" aria-hidden="true"><rect x="40" y="26" width="58" height="50" rx="6" fill="#D50032" stroke="#3B0C18" stroke-width="2"/><rect x="40" y="26" width="58" height="12" rx="4" fill="#A3002A"/><path d="M98 66 h36 l18 14 v10 h-54z" fill="#F2BED8" stroke="#3B0C18" stroke-width="2"/><circle cx="62" cy="96" r="12" fill="#3B0C18"/><circle cx="62" cy="96" r="5" fill="#FFE2C4"/><circle cx="140" cy="96" r="12" fill="#3B0C18"/><circle cx="140" cy="96" r="5" fill="#FFE2C4"/><g transform="translate(118 14)"><rect width="72" height="26" rx="13" fill="#FFFBF8" stroke="#3B0C18" stroke-width="1.6"/><text x="36" y="17" text-anchor="middle" font-family="DM Mono, monospace" font-size="11" fill="#3B0C18">★ 4.5+</text></g><line x1="2" y1="110" x2="198" y2="110" stroke="#3B0C18" stroke-width="2"/></svg>
+          </div>
+          <div class="txt"><h3>At home, too</h3><p>Delivery is tracked every week: prep time, platform ratings, refunds, missing items and time offline. I ran the rider handover each day, and ratings were typically 4.5 stars or more.</p></div>
+        </article>
+        <div class="regular-card"><span class="eyebrow">All seven steps</span><strong>A regular. Now keep them coming back.</strong></div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap"><p class="note" style="margin-top:22px">Drawings are illustrative.</p></div>
+</section>
+
+<!-- BRIEF -->
+<section class="section" id="brief">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Your brief, my evidence</span>
+      <h2>Where to find each part of the role</h2>
+      <p>The left column follows the headings in the Restaurant Manager advert.</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>What the role asks for</th><th>Where the evidence is</th><th>Match</th></tr></thead>
+        <tbody>
+          <tr><td>Team leadership and development</td><td>Briefings with a purpose (<a href="#habits">habits</a>) and the promotion ladder (<a href="#cases">case 4</a>)</td><td><span class="strong">Strong</span></td></tr>
+          <tr><td>Guest experience and guest concerns</td><td>The seven steps from <a href="#journey">first visit to regular</a></td><td><span class="strong">Strong</span></td></tr>
+          <tr><td>Daily operations and brand standards</td><td>A 99.9% brand-standards audit in the <a href="#audits">audit console</a>; the busiest day in <a href="#cases">case 1</a></td><td><span class="strong">Strong</span></td></tr>
+          <tr><td>Health, food safety and hygiene</td><td>NSF 98.71% with zero critical findings (<a href="#audits">audit console</a>)</td><td><span class="strong">Strong</span></td></tr>
+          <tr><td>Financial performance</td><td>A daily forecast and a weekly report (<a href="#habits">habits</a>); labour, cost-of-sales and waste figures are on my CV</td><td><span class="strong">Strong</span></td></tr>
+          <tr><td>Staff training and retention</td><td>Cross-training that held on the busiest day (<a href="#cases">case 1</a>) and the sign-off ladder (<a href="#cases">case 4</a>)</td><td><span class="strong">Strong</span></td></tr>
+          <tr><td>Marketing and local store promotions</td><td>The university keychain and the embassy cart (<a href="#cases">cases 2 and 3</a>)</td><td><span class="strong">Strong</span></td></tr>
+          <tr><td>Compliance and audit readiness</td><td>Audit results at two sites (<a href="#audits">audit console</a>)</td><td><span class="strong">Strong</span></td></tr>
+          <tr><td>Delivery and online reputation</td><td>Reviews answered and delivery tracked weekly (<a href="#journey">steps 6 and 7</a>)</td><td><span class="strong">Strong</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- CASES -->
+<section class="section" id="cases" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Four cases</span>
+      <h2>A record day, a reason to return, an off-site crowd and a team that climbed</h2>
+    </div>
+    <div class="cases">
+      <article class="case">
+        <div class="case-art">
+          <svg width="320" height="240" viewBox="0 0 320 240" role="img" aria-label="Illustration: a kitchen order screen full of tickets, and a bar showing about £4,500 of the day's £11,000 taken between 11:00 and 15:00">
+            <text x="16" y="24" font-family="DM Mono, monospace" font-size="11" fill="#E7B9C9" letter-spacing="1.5">EXPO SCREEN · 11:00</text>
+            <rect x="16" y="34" width="288" height="118" rx="10" fill="#4D1322"/>
+            <g id="tickets" transform="translate(26 44)"></g>
+            <text x="16" y="180" font-family="DM Mono, monospace" font-size="10" fill="#E7B9C9" letter-spacing="1">SALES, ABOUT £11,000 FOR THE DAY</text>
+            <rect x="16" y="190" width="288" height="16" rx="8" fill="#62192C"/>
+            <rect id="peakBar" x="16" y="190" width="118" height="16" rx="8" fill="#F2BED8" style="transform-origin:16px 198px"/>
+            <text x="16" y="224" font-family="DM Mono, monospace" font-size="10" fill="#FFF5F0">£4,500+ by 15:00</text>
+            <text x="304" y="224" text-anchor="end" font-family="DM Mono, monospace" font-size="10" fill="#E7B9C9">close</text>
+          </svg>
+          <span class="note">Bar to scale. Figures from memory, after discounts.</span>
+        </div>
+        <div class="case-body">
+          <span class="eyebrow">Case 1 · Pressure · Shake Shack Birmingham</span>
+          <h3>International Burger Day</h3>
+          <p>On 28 May 2025 every burger was buy-one-get-one-free. I had walked every station and could see the queue behind the shutter from 10:30. Then, at 11:00 exactly, a delivery worth about £4,000 arrived at the back door.</p>
+          <ol class="tl" aria-label="Burger Day timeline">
+            <li><span class="t">11:00</span><span>Doors open. I took the two slower team members off Expo to put the fresh and frozen stock away, and ran Expo alone with 15 to 20 orders on the screen.</span></li>
+            <li><span class="t">11:30</span><span>Both back. I joined the one colleague running a dining area of 120 to 150 seats.</span></li>
+            <li><span class="t">Then</span><span>Service on time, so I stepped off the stations to restock, run temperature checks and talk to guests.</span></li>
+            <li><span class="t">15:00</span><span>Guests eased off. I covered the team's breaks, two at a time.</span></li>
+          </ol>
+          <p>We took more than £4,500 between 11:00 and 15:00 and about £11,000 for the day. Because most people knew most stations, they ran over to help on Expo whenever their own station was under control.</p>
+          <p class="lesson"><b>What it taught me:</b> cross-training pays off on the busiest day, and the manager should step off the stations as soon as service allows.</p>
+        </div>
+      </article>
+
+      <article class="case">
+        <div class="case-art">
+          <svg width="320" height="240" viewBox="0 0 320 240" role="img" aria-label="Illustration: a keychain tag with a QR code, beside twelve months of a buy-one-get-one offer">
+            <g transform="translate(26 36)">
+              <circle cx="40" cy="20" r="16" fill="none" stroke="#E7B9C9" stroke-width="4"/>
+              <rect x="34" y="34" width="12" height="16" rx="3" fill="#E7B9C9"/>
+              <g id="keytag" style="transform-origin:40px 50px">
+                <rect x="0" y="50" width="80" height="112" rx="16" fill="#F2BED8"/>
+                <circle cx="40" cy="64" r="5" fill="#4D1322"/>
+                <g id="qr" transform="translate(12 78)"></g>
+                <text x="40" y="154" text-anchor="middle" font-family="DM Mono, monospace" font-size="8" fill="#3B0C18" letter-spacing="1">BOGO</text>
+              </g>
+            </g>
+            <text x="138" y="52" font-family="DM Mono, monospace" font-size="10" fill="#E7B9C9" letter-spacing="1.2">VALID 12 MONTHS</text>
+            <text x="138" y="68" font-family="DM Mono, monospace" font-size="10" fill="#E7B9C9" letter-spacing="1.2">ONCE A DAY</text>
+            <g id="months" transform="translate(138 84)"></g>
+            <text x="138" y="190" font-family="Fraunces, Georgia, serif" font-size="17" font-weight="700" fill="#FFF5F0">One guest.</text><text x="138" y="212" font-family="Fraunces, Georgia, serif" font-size="17" font-weight="700" fill="#FFF5F0">A year of visits.</text>
+          </svg>
+          <span class="note">One square per month the keychain stayed valid.</span>
+        </div>
+        <div class="case-body">
+          <span class="eyebrow">Case 2 · Local marketing · Shake Shack Birmingham</span>
+          <h3>A keychain that brought students back</h3>
+          <p>I led a university event for the restaurant: custard sampling and a competition. The winners took home a keychain with a QR code on the back, worth a buy-one-get-one at the restaurant once a day, as often as they liked, for a whole year.</p>
+          <p>A free sample brings a crowd for one afternoon. The keychain gave the same students a reason to walk back in long after the event, and I watched them redeem it at the till.</p>
+          <p class="lesson"><b>Why it matters here:</b> a local promotion earns most when it brings the same guest back, and a residents' restaurant runs on those repeat visits.</p>
+        </div>
+      </article>
+
+      <article class="case">
+        <div class="case-art">
+          <svg width="320" height="240" viewBox="0 0 320 240" role="img" aria-label="Illustration: a food cart with a long queue, beside a grid of 200 squares, one per ten guests">
+            <g transform="translate(14 30)">
+              <path d="M18 40 Q60 6 102 40 Z" fill="#D50032"/><line x1="60" y1="40" x2="60" y2="70" stroke="#FFF5F0" stroke-width="2"/>
+              <rect x="10" y="70" width="100" height="56" rx="8" fill="#FFF5F0"/><rect x="10" y="70" width="100" height="12" rx="6" fill="#F2BED8"/>
+              <rect x="22" y="90" width="40" height="8" rx="3" fill="#4D1322"/><g stroke="#E7B9C9" stroke-width="1.6" fill="none" stroke-linecap="round" opacity=".8"><path d="M30 86 q-3 -6 0 -12"/><path d="M42 86 q-3 -6 0 -12"/><path d="M54 86 q-3 -6 0 -12"/></g>
+              <circle cx="30" cy="132" r="9" fill="#3B0C18" stroke="#FFF5F0" stroke-width="2"/><circle cx="92" cy="132" r="9" fill="#3B0C18" stroke="#FFF5F0" stroke-width="2"/>
+              <g id="cartQueue" fill="#F2BED8"><g><circle cx="130" cy="96" r="6"/><rect x="124" y="103" width="12" height="22" rx="6"/></g><g><circle cx="148" cy="98" r="6"/><rect x="142" y="105" width="12" height="22" rx="6"/></g><g><circle cx="166" cy="96" r="6"/><rect x="160" y="103" width="12" height="22" rx="6"/></g><g opacity=".7"><circle cx="184" cy="98" r="6"/><rect x="178" y="105" width="12" height="22" rx="6"/></g><g opacity=".5"><circle cx="202" cy="96" r="6"/><rect x="196" y="103" width="12" height="22" rx="6"/></g><g opacity=".35"><circle cx="220" cy="98" r="6"/><rect x="214" y="105" width="12" height="22" rx="6"/></g><g opacity=".2"><circle cx="238" cy="96" r="6"/><rect x="232" y="103" width="12" height="22" rx="6"/></g></g>
+              <line x1="0" y1="142" x2="292" y2="142" stroke="#62192C" stroke-width="2"/>
+            </g>
+            <g id="grid200" transform="translate(16 186)"></g>
+          </svg>
+          <span class="note">Each square is ten guests. Two hundred squares.</span>
+        </div>
+        <div class="case-body">
+          <span class="eyebrow">Case 3 · Off-site · London, 2025</span>
+          <h3>A cart at the US Embassy</h3>
+          <p>I planned and ran a full day of free cheeseburgers at the US Embassy in London, served from one cart. Raw patties and buns came from a nearby restaurant and were cooked fresh at the cart. I prepped stock at the shack, chose the team, briefed them, and set who cooked, who assembled and who served.</p>
+          <p>Food safety ran off-site too: hot holding, temperature checks and hand-washing at the cart. More than 2,000 guests were served, everyone in the line, and the embassy thanked the team.</p>
+          <p class="lesson"><b>Why it matters here:</b> an event is a first visit for thousands of people at once, and it needs the same standards as the dining room.</p>
+        </div>
+      </article>
+
+      <article class="case">
+        <div class="case-art">
+          <svg width="320" height="240" viewBox="0 0 320 240" role="img" aria-label="Illustration: a six-step promotion staircase with a box of doughnuts at the top">
+            <g id="stairs">
+              <rect x="20" y="190" width="46" height="30" fill="#62192C"/>
+              <rect x="66" y="164" width="46" height="56" fill="#7A1631"/>
+              <rect x="112" y="138" width="46" height="82" fill="#A3002A"/>
+              <rect x="158" y="112" width="46" height="108" fill="#C2002E"/>
+              <rect x="204" y="86" width="46" height="134" fill="#D50032"/>
+              <rect x="250" y="60" width="50" height="160" fill="#F2BED8"/>
+            </g>
+            <g font-family="DM Mono, monospace" font-size="8.5" fill="#FFF5F0" text-anchor="middle"><text x="43" y="208">TM</text><text x="89" y="182">MS</text><text x="135" y="156">CT</text><text x="181" y="130">AM</text><text x="227" y="104">AGM</text><text x="275" y="78" fill="#3B0C18">GM</text></g>
+            <g transform="translate(246 26)"><rect width="58" height="26" rx="4" fill="#FFF5F0"/><rect width="58" height="7" rx="3" fill="#5E7D4E"/><g fill="#F2BED8"><circle cx="14" cy="17" r="6"/><circle cx="29" cy="17" r="6"/><circle cx="44" cy="17" r="6"/></g><g fill="#FFF5F0"><circle cx="14" cy="17" r="2"/><circle cx="29" cy="17" r="2"/><circle cx="44" cy="17" r="2"/></g></g>
+          </svg>
+          <span class="note">The promotion ladder at Shake Shack.</span>
+        </div>
+        <div class="case-body">
+          <span class="eyebrow">Case 4 · People · Canary Wharf to Birmingham</span>
+          <h3>A box of doughnuts for every sign-off</h3>
+          <p>A sign-off at Shake Shack means running a real shift alone, with no help, while quality, compliance, guest touchpoints and the team are all checked. When I passed mine at Canary Wharf, I bought Krispy Kreme doughnuts for the whole team that trained me.</p>
+          <div class="ladder" aria-label="Promotion ladder"><span>Team Member</span><em>→</em><span>Multi-Station</span><em>→</em><span>Cross Trainer</span><em>→</em><span>Assistant Manager</span><em>→</em><span>AGM</span><em>→</em><span>General Manager</span></div>
+          <p>From then on, every successful sign-off earned the team a box, and I carried the habit to Birmingham. One person's win became the whole team's, and the next person started working towards their own.</p>
+          <p class="lesson"><b>What it taught me:</b> a promotion path people can see, and celebrate, keeps a mixed new team pulling in one direction.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- HABITS -->
+<section class="section on-red" id="habits">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Six habits</span>
+      <h2>What the team would notice in my first week</h2>
+    </div>
+    <div class="habits">
+      <div class="habit" tabindex="0"><span class="ic"><svg viewBox="0 0 24 24"><path d="M3 20h18"/><path d="M6 16v-5"/><path d="M11 16V7"/><path d="M16 16v-8"/><path d="M4 9l6-4 5 3 5-4"/></svg></span><span class="k">Daily</span><h3>Set the day's forecast</h3><p>I set the daily and weekly sales forecasts at Birmingham and planned deployment, labour and prep around them.</p><span class="where">Shake Shack Birmingham</span></div>
+      <div class="habit" tabindex="0"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2"/><path d="M9 2h6"/></svg></span><span class="k">Every task</span><h3>Do it, then time it</h3><p>Each task gets done by me first and timed. Then it goes to the team with a time limit and proper coaching.</p><span class="where">Every site</span></div>
+      <div class="habit" tabindex="0"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="5" cy="19" r="2"/><circle cx="19" cy="5" r="2"/><path d="M7 19h6a4 4 0 0 0 0-8h-2a4 4 0 0 1 0-8h6"/></svg></span><span class="k">Through every shift</span><h3>Walk the travel path</h3><p>From the front door to the staff room and back, several times a shift, so shortages and compliance slips show early.</p><span class="where">Shake Shack Birmingham</span></div>
+      <div class="habit" tabindex="0"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 10v4a1 1 0 0 0 1 1h3l5 4V5L8 9H5a1 1 0 0 0-1 1z"/><path d="M17 9a4 4 0 0 1 0 6"/></svg></span><span class="k">Before service</span><h3>Brief with a purpose</h3><p>The briefing before service tells the team the day's goal, what they are working on and why managers ask for each task.</p><span class="where">Every shift</span></div>
+      <div class="habit" tabindex="0"><span class="ic"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-12.6 6.5L3 20l1.5-5.4A8 8 0 1 1 21 12z"/><path d="M9 12l2 2 4-4"/></svg></span><span class="k">Daily</span><h3>Close the loop with guests</h3><p>Read the feedback each day, share good and bad comments in the briefing, call back low scorers and fix the cause.</p><span class="where">Shake Shack Birmingham</span></div>
+      <div class="habit" tabindex="0"><span class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M12 8l1.2 2.5 2.8.4-2 2 .5 2.8-2.5-1.3-2.5 1.3.5-2.8-2-2 2.8-.4z"/></svg></span><span class="k">On the spot</span><h3>Recognise it in public</h3><p>A Caught Doing Right card for any good catch, from food knowledge to a guest win, with team wins named in the briefing.</p><span class="where">Shake Shack and Fresh Bake</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- PLAN -->
+<section class="section" id="plan">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">First ninety days</span>
+      <h2>Learn the restaurant, ask why, then fix and lock in</h2>
+    </div>
+    <div class="plan">
+      <div><div class="seg"><i></i></div><span class="d">Days 1 to 15</span><h3>Learn</h3><p>Get trained, learn the menu and the processes, and find the bottlenecks.</p></div>
+      <div><div class="seg"><i></i></div><span class="d">Days 16 to 30</span><h3>Ask why</h3><p>Understand why each process was chosen before changing any of it.</p></div>
+      <div><div class="seg"><i></i></div><span class="d">Days 31 to 60</span><h3>Fix and test</h3><p>Try new approaches on the bottlenecks and measure each one.</p></div>
+      <div><div class="seg"><i></i></div><span class="d">Days 61 to 90</span><h3>Lock in</h3><p>Keep what worked and write it into the routine.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" id="faq" style="padding-top:0">
+  <div class="wrap faq-grid">
+    <div class="section-head">
+      <span class="eyebrow">Before we speak</span>
+      <h2>Questions you may have</h2>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>Why Rosa's Thai?</summary>
+        <div class="ans">
+          <p>Rosa's began on Brick Lane in 2007 and has grown to more than 40 restaurants in the UK. In Dubai, eathos has taken it from JBR to Dubai Hills and the Dubai Mall. A neighbourhood restaurant lives on guests who come back, and bringing guests back is the part of the job I enjoy most.</p>
+          <p>The role asks for brand standards, audit readiness and regular financial reviews. My own sites ran that way: a daily forecast, a weekly report, audits and checklists for every shift.</p>
+        </div>
+      </details>
+      <details>
+        <summary>What will I bring with me?</summary>
+        <div class="ans">
+          <ul>
+            <li><b>Table service:</b> a hospitality team running food to the tables, table touches and refills, clearing tables and resetting the dining room.</li>
+            <li><b>Numbers:</b> daily point-of-sale and labour review, a cost-of-goods report twice a month, the site P&amp;L each period, and the site's break-even sales and store contribution.</li>
+            <li><b>Food safety:</b> HACCP plans written when Fresh Bake opened and at Shake Shack, temperature logs, corrective actions, and signed opening and closing checks.</li>
+            <li><b>Delivery:</b> the rider handover at peak, platform ratings, and refund disputes with the delivery platforms.</li>
+            <li><b>Equipment:</b> daily equipment checks, faults chased until fixed, a preventive maintenance schedule, and repair quotes checked against budget.</li>
+            <li><b>Mixed teams:</b> rotas published a week ahead, built around availability requests, with earlies, lates and weekends shared fairly.</li>
+          </ul>
+        </div>
+      </details>
+      <details>
+        <summary>Can I work in the UAE?</summary>
+        <div class="ans"><p>I am an Indian national, so the role needs a UAE employment visa sponsored by the employer. The medical, Emirates ID and paperwork steps can start as soon as an offer is made.</p></div>
+      </details>
+      <details>
+        <summary>Will I relocate to Dubai?</summary>
+        <div class="ans"><p>Yes. I moved from India to the UK for my MBA and then worked across Birmingham, Leicester and London, so moving for the right role is familiar.</p></div>
+      </details>
+      <details>
+        <summary>When can I start?</summary>
+        <div class="ans"><p>Immediately.</p></div>
+      </details>
+      <details>
+        <summary>Why this move?</summary>
+        <div class="ans"><p>Because each step should be bigger than the last. Running a busy dining room for a brand that is still adding Dubai sites is that next step.</p></div>
+      </details>
+      <details>
+        <summary>Which languages do I speak?</summary>
+        <div class="ans"><p>English and Hindi fluently, and Gujarati as my first language.</p></div>
+      </details>
+      <details>
+        <summary>What are my qualifications?</summary>
+        <div class="ans"><ul>
+          <li>MBA, Operations Management (2:1), Aston University</li>
+          <li>B.Tech, Mechanical Engineering, C. U. Shah University</li>
+          <li>BCS Foundation and Practitioner certificates in business analysis</li>
+          <li>Level 2 Food Safety, Fire Marshal and First Aid</li>
+        </ul></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CLOSE -->
+<section class="on-red close">
+  <div class="wrap close-grid">
+    <div>
+      <span class="eyebrow">Next</span>
+      <h2>I would like to run a Rosa's Thai dining room in Dubai and give its guests a reason to come back every week.</h2>
+      <p>urvish.mb@gmail.com · +91 99988 28555</p>
+    </div>
+    <svg width="300" height="200" viewBox="0 0 300 200" aria-hidden="true"><rect x="0" y="170" width="300" height="30" fill="#A3002A"/><rect x="40" y="62" width="220" height="110" fill="#FAF3ED"/><rect x="40" y="62" width="220" height="10" fill="#3B0C18"/><rect x="48" y="82" width="204" height="16" fill="#3B0C18"/><g fill="#FAF3ED"><rect x="60" y="82" width="12" height="16"/><rect x="84" y="82" width="12" height="16"/><rect x="108" y="82" width="12" height="16"/><rect x="132" y="82" width="12" height="16"/><rect x="156" y="82" width="12" height="16"/><rect x="180" y="82" width="12" height="16"/><rect x="204" y="82" width="12" height="16"/><rect x="228" y="82" width="12" height="16"/></g><rect x="60" y="110" width="80" height="56" rx="4" fill="#FFE2C4" stroke="#3B0C18" stroke-width="3"/><rect x="164" y="108" width="40" height="64" rx="4" fill="#3B0C18"/><rect x="170" y="114" width="28" height="30" rx="2" fill="#FFE2C4"/><path d="M20 40 Q150 70 280 40" stroke="#FFF5F0" stroke-opacity=".6" stroke-width="1.2" fill="none"/><g fill="#F2BED8"><ellipse cx="60" cy="56" rx="7" ry="8"/><ellipse cx="150" cy="62" rx="7" ry="8"/><ellipse cx="240" cy="56" rx="7" ry="8"/></g><g fill="#F2BED8"><circle cx="230" cy="150" r="6"/><rect x="224" y="156" width="12" height="16" rx="6"/></g></svg>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap"><span>Personal page. Not affiliated with or endorsed by any employer named here.</span><span>Urvishkumar Badreshiya</span></div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+(function(){
+  var NS='http://www.w3.org/2000/svg';
+  function el(tag,attrs){var e=document.createElementNS(NS,tag);for(var k in attrs)e.setAttribute(k,attrs[k]);return e;}
+
+  // Expo screen: 18 tickets, 6 x 3
+  var tk=document.getElementById('tickets');
+  for(var t=0;t<18;t++){var c=t%6,r=Math.floor(t/6);
+    var g=el('g',{transform:'translate('+(c*45)+' '+(r*34)+')'});
+    g.appendChild(el('rect',{width:38,height:28,rx:4,fill:'#FFF5F0'}));
+    g.appendChild(el('rect',{width:38,height:6,rx:2,fill:(t%4===0)?'#D50032':'#F2BED8'}));
+    g.appendChild(el('rect',{x:5,y:12,width:24,height:2.5,rx:1,fill:'#6E5960'}));
+    g.appendChild(el('rect',{x:5,y:19,width:16,height:2.5,rx:1,fill:'#6E5960'}));
+    tk.appendChild(g);}
+
+  // Decorative QR-style grid on the keytag (not a working code)
+  var qr=document.getElementById('qr');
+  var bits='1110111100101101111011010110010101101110010110101011011110111101';
+  for(var q=0;q<64;q++){if(bits[q]==='1'){qr.appendChild(el('rect',{x:(q%8)*7,y:Math.floor(q/8)*7,width:6,height:6,fill:'#3B0C18'}));}}
+
+  // Twelve months, 6 x 2
+  var mo=document.getElementById('months');
+  for(var m=0;m<12;m++){mo.appendChild(el('rect',{x:(m%6)*26,y:Math.floor(m/6)*30,width:20,height:22,rx:4,fill:'#F2BED8'}));}
+
+  // 200 squares, 40 x 5
+  var g2=document.getElementById('grid200');
+  for(var i=0;i<200;i++){var gc=i%40,gr=Math.floor(i/40);
+    g2.appendChild(el('rect',{x:gc*7.2,y:gr*7.2,width:5.6,height:5.6,rx:1,fill:'#F2BED8'}));}
+
+  // Donut: 10 of 11 at 100 per cent
+  var dC=2*Math.PI*46, donut=document.getElementById('donutFill');
+  donut.style.strokeDasharray=dC; donut.style.strokeDashoffset=dC*(1-10/11);
+
+  // Bars on a 90 to 100 axis
+  document.querySelectorAll('.bar-fill').forEach(function(b){
+    var v=parseFloat(b.dataset.v); b.style.transform='scaleX('+Math.max(0,(v-90)/10)+')';
+  });
+
+  // Route stops light with chapters (works without GSAP)
+  var stops=document.querySelectorAll('.route-svg .stop');
+  var items=document.querySelectorAll('.route-list li');
+  var chapters=document.querySelectorAll('.chapter');
+  function light(n){
+    stops.forEach(function(st,i){st.classList.toggle('on',i<=n);});
+    items.forEach(function(it,i){it.classList.toggle('on',i===n);});
+    chapters.forEach(function(ch,i){ch.classList.toggle('on',i===n);});
+  }
+  light(0);
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)light(parseInt(e.target.dataset.stop,10));});},{rootMargin:'-45% 0px -45% 0px'});
+    chapters.forEach(function(c){io.observe(c);});
+  }
+
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduce||!window.gsap) return;
+  gsap.registerPlugin(ScrollTrigger);
+  var E='power3.out';
+
+  // Hero: lanterns settle, wok flares, the regular walks up and is greeted. Once.
+  var tl=gsap.timeline({delay:.35,defaults:{ease:E}});
+  tl.from('#lanterns .lt',{rotation:function(i){return i%2?7:-7;},transformOrigin:'50% 0%',duration:1.2,stagger:.06,ease:'elastic.out(1,.45)'})
+    .from('#flame',{scale:.4,transformOrigin:'50% 100%',duration:.6},'<.2')
+    .from('#steam path',{opacity:0,y:6,duration:.8,stagger:.15},'<.1')
+    .from('#spillShape',{opacity:0,duration:.8},'<')
+    .from('#guest',{x:46,duration:1},'<.1')
+    .from('#bubble',{opacity:0,scale:.8,transformOrigin:'478px 404px',duration:.45},'-=.2')
+    .from('#openSign',{rotation:-8,transformOrigin:'50% 0%',duration:.8,ease:'elastic.out(1,.5)'},'<')
+    .from('.float-a',{y:10,opacity:.4,duration:.5},'-=.6')
+    .from('.float-b',{y:10,opacity:.4,duration:.5},'<.08');
+
+  // Ticker moves with scroll, not on a loop
+  gsap.fromTo('#ticker',{x:0},{x:-420,ease:'none',scrollTrigger:{trigger:'.ticker',start:'top bottom',end:'bottom top',scrub:.6}});
+
+  // Route path draws with scroll from a visible minimum
+  var p=document.getElementById('routePath'), L=p.getTotalLength();
+  p.style.strokeDasharray=L;
+  gsap.fromTo(p,{strokeDashoffset:L*.6},{strokeDashoffset:0,ease:'none',scrollTrigger:{trigger:'.chapters',start:'top 70%',end:'bottom 60%',scrub:.6}});
+
+  // Audit console: bars, donut and tiles settle once on entry
+  document.querySelectorAll('.bar-fill').forEach(function(b){
+    var v=Math.max(0,(parseFloat(b.dataset.v)-90)/10);
+    gsap.fromTo(b,{scaleX:v*.4},{scaleX:v,duration:1,ease:E,scrollTrigger:{trigger:'.console',start:'top 80%',once:true}});
+  });
+  gsap.fromTo(donut,{strokeDashoffset:dC*.7},{strokeDashoffset:dC*(1-10/11),duration:1.1,ease:E,scrollTrigger:{trigger:'.console',start:'top 80%',once:true}});
+  gsap.from('.tile',{y:14,opacity:.35,duration:.5,ease:E,stagger:.06,scrollTrigger:{trigger:'.console',start:'top 80%',once:true}});
+
+  // Journey: horizontal pinned track on large screens, vertical grid elsewhere
+  var mm=gsap.matchMedia();
+  var track=document.getElementById('track'), fill=document.getElementById('cdFill'), count=document.getElementById('cdCount'), sec=document.getElementById('journey');
+  mm.add('(min-width: 1000px) and (min-height: 680px)',function(){
+    track.classList.add('h'); sec.classList.add('pinned');
+    var dist=function(){var w=track.parentElement,cs=getComputedStyle(w);var inner=w.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight);return Math.max(0,track.scrollWidth-inner);};
+    gsap.to(track,{x:function(){return -dist();},ease:'none',scrollTrigger:{trigger:sec,start:'top 58px',end:function(){return '+='+dist();},pin:sec,pinSpacing:true,scrub:.6,invalidateOnRefresh:true,
+      onUpdate:function(self){fill.style.transform='scaleX('+Math.max(.06,self.progress)+')';count.textContent=Math.max(1,Math.ceil(self.progress*7))+' / 7';}}});
+    return function(){track.classList.remove('h');sec.classList.remove('pinned');gsap.set(track,{x:0});fill.style.transform='scaleX(1)';count.textContent='7 / 7';};
+  });
+  mm.add('(max-width: 999px), (max-height: 679px)',function(){
+    gsap.utils.toArray('.stage').forEach(function(st){gsap.from(st,{y:24,opacity:.4,duration:.6,ease:E,scrollTrigger:{trigger:st,start:'top 88%',once:true}});});
+  });
+
+  // Case 1: tickets drop onto the screen, the peak bar grows to scale
+  gsap.from('#tickets > g',{y:-8,opacity:.3,duration:.4,ease:E,stagger:.04,scrollTrigger:{trigger:'#tickets',start:'top 85%',once:true}});
+  gsap.fromTo('#peakBar',{scaleX:.15},{scaleX:1,ease:'none',scrollTrigger:{trigger:'#peakBar',start:'top 90%',end:'top 50%',scrub:.5}});
+
+  // Case 2: the tag swings once, months fill in order
+  gsap.from('#keytag',{rotation:-12,transformOrigin:'50% 0%',duration:1.2,ease:'elastic.out(1,.4)',scrollTrigger:{trigger:'#keytag',start:'top 85%',once:true}});
+  gsap.fromTo('#months rect',{opacity:.25},{opacity:1,duration:.3,ease:E,stagger:.07,scrollTrigger:{trigger:'#months',start:'top 85%',once:true}});
+
+  // Case 3: grid sweeps in, queue shuffles toward the cart
+  gsap.fromTo('#grid200 rect',{opacity:.25},{opacity:1,duration:.25,ease:E,stagger:{each:.005},scrollTrigger:{trigger:'#grid200',start:'top 88%',once:true}});
+  gsap.from('#cartQueue > g',{x:14,duration:.6,ease:E,stagger:.05,scrollTrigger:{trigger:'#cartQueue',start:'top 85%',once:true}});
+
+  // Case 4: stairs rise step by step
+  gsap.from('#stairs rect',{scaleY:.4,transformOrigin:'bottom',duration:.55,ease:E,stagger:.08,scrollTrigger:{trigger:'#stairs',start:'top 85%',once:true}});
+
+  // Ninety-day bar segments fill with scroll
+  gsap.fromTo('.seg i',{scaleX:.25},{scaleX:1,ease:'none',stagger:.25,scrollTrigger:{trigger:'#plan',start:'top 75%',end:'center 55%',scrub:.5}});
+})();
+</script>
+
+</body>
+</html>
